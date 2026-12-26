@@ -1,8 +1,15 @@
 #pragma once
 #include <cstdint>
 inline std::string ClientVersion = "version-52ce6b53b208434f";
-
-//Total offsets: 7011
+/* =============================================================
+/*                   L O R D . L U I S
+/* -------------------------------------------------------------
+/*  Roblox Version  : version-52ce6b53b208434f                   
+/*  Dumper Version  : RbxDumperV2                                
+/*  Dumped At       : 23:46 24/12/2026 (GMT)                     
+/*  Total Offsets   : 7011                                       
+/* =============================================================
+*/
 
 namespace offsets {
 
