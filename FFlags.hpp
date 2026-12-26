@@ -1,6 +1,6 @@
 #pragma once
 /* =============================================================
-/*                   FallenWare offsets mirror
+/*                   L O R D . L U I S
 /* -------------------------------------------------------------
 /*  Roblox Version  : version-52ce6b53b208434f                   
 /*  Dumper Version  : RbxDumperV2                                
